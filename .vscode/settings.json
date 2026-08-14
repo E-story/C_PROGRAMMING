@@ -1,0 +1,19 @@
+{
+    "editor.tabSize": 4,
+    "code-runner.saveFileBeforeRun": true,
+    "code-runner.runInTerminal": true,
+    // "code-runner.executorMap": {
+    //     "c": "cd $dir && gcc $fileName -o $fileNameWithoutExt && $dir$fileNameWithoutExt",
+    // },
+    "terminal.integrated.defaultProfile.windows": "Command Prompt",
+    "terminal.integrated.profiles.windows": {
+        "Command Prompt": {
+            "path": [
+                "${env:windir}\\Sysnative\\cmd.exe",
+                "${env:windir}\\System32\\cmd.exe"
+            ],
+            "args": ["/k", "chcp 65001"],
+            "icon": "terminal-cmd"
+        },
+    }
+}
